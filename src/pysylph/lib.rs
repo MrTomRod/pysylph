@@ -1257,7 +1257,7 @@ impl Sketcher {
                 scalable_cuckoo_filter::ScalableCuckooFilterBuilder::new()
                     .initial_capacity(1_000_000_0)
                     .false_positive_probability(x)
-                    .hasher(fxhash::FxHasher::default())
+                    .hasher(fxhash::FxHasher64::default())
                     .rng(SmallRng::seed_from_u64(sylph::constants::DEFAULT_RNG_SEED))
                     .finish(),
             ),

@@ -929,7 +929,7 @@ checksum = "73473c0e59e6d5812c5dfe2a064a6444949f089e20eec9a2e5506596494e4623"
 [[package]]
 name = "sylph"
 version = "1.0.0"
-source = "git+https://github.com/MrTomRod/sylph?rev=4b5c2beb05312d9da9006529b12ad24ec47f0914#4b5c2beb05312d9da9006529b12ad24ec47f0914"
+source = "git+https://github.com/MrTomRod/sylph?rev=49e8f6effe568625339057cb24eb2ac04295da1a#49e8f6effe568625339057cb24eb2ac04295da1a"
 dependencies = [
  "bincode",
  "boomphf",
